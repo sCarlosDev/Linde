@@ -1,0 +1,19 @@
+# Mantener fuera las compilaciones, las sesiones locales y los archivos de prueba.
+# Para añadir un archivo distribuible, incluir su ruta explícita aquí.
+*
+!/src/
+!/tests/
+!/docs/
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/docs/de-oido.png
+!/src/Linde.csproj
+!/src/Linde.ico
+!/src/Mark.png
+!/src/Motor.cs
+!/src/Panel.xaml
+!/src/Panel.xaml.cs
+!/src/Program.cs
+!/tests/Linde.Tests.csproj
+!/tests/Program.cs
